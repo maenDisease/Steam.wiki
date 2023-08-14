@@ -1,0 +1,1 @@
+This manual will provide necessary information outlining the Steam theme's structure and practices, critical for maintenance.
