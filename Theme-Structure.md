@@ -3,13 +3,38 @@ The theme sections the Discord UI for better readability and context isolation a
 ***
 
 ## app
+### background
+
+### notice
+
+### scrollbar
+
+### status
+
+### svg
+
+### text
+
+### titlebar
+
+### tooltips
+
 ## bd
+
 ## chat
+
 ## guilds
-## inpputs
+
+## inputs
+
 ## modals
+
 ## pages
+
 ## plugins
+
 ## popouts
+
 ## settings
+
 ## sidebar
